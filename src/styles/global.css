@@ -65,11 +65,9 @@ ul {
 }
 
 p {
-  font-family: garamond-premier-pro, serif;
   font-size: 20px;
   line-height: 28px;
   letter-spacing: -0.1px;
-  color: var(--cav-color-stroke-default);
 }
 
 .disabled {

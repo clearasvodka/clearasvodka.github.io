@@ -1,5 +1,5 @@
 :root {
-  /* reference colors */
+  /* REFERENCE COLORS */
   --cav-color-white: oklch(1 0 0);
   --cav-color-neutral-5: oklch(98.5% 0 0);
   --cav-color-neutral-10: oklch(97% 0 0);
@@ -18,19 +18,7 @@
   --cav-color-background-base: light-dark(var(--cav-color-white), var(--cav-color-neutral-100));
   --cav-color-background-inverse: light-dark(var(--cav-color-neutral-100), var(--cav-color-white));
   --cav-color-surface: light-dark (var(--cav-color-neutral-10), var(--cav-color-neutral-90));
-  --cav-color-content-primary: var(--cav-color-neutral-100);
-  --cav-color-content-secondary: oklch(
-    from var(--cav-color-content-primary) l c h / 0.48
-  );
-  --cav-color-content-disabled: oklch(
-    from var(--cav-color-content-primary) l c h / 0.2
-  );
-  --cav-color-stroke-default: var(--cav-color-neutral-40);
+  --cav-color-content-primary: light-dark (var(--cav-color-neutral-100), var(--cav-color-neutral-10));
+  --cav-color-stroke-default: light-dark (var(--cav-color-neutral-40), var(--cav-color-neutral-60));
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --cav-color-content-primary: var(--cav-color-neutral-10);
-    --cav-color-stroke-default: var(--cav-color-neutral-60);
-  }
-}
