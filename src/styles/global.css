@@ -13,6 +13,7 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+  color-scheme: light dark;
 }
 
 body {
@@ -35,7 +36,6 @@ h1 {
 }
 
 h2 {
-  font-family: linotype-sabon, sans-serif;
   font-weight: 700;
   font-size: 24px;
   line-height: 32px;
